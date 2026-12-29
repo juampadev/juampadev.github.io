@@ -36,7 +36,7 @@ h1 i{display:inline-block;font-style:normal}.js h1 i{animation:up 1s cubic-bezie
 </style>
 <nav aria-label="Principal"><b>Juan Pablo Rios</b><div><a href="#proyectos">Proyectos</a><a href="#tecnologias">Tecnologías</a><a href="#contacto">Contacto</a></div></nav>
 <header class="hero"><h1 aria-label="Sistemas que responden cuando preguntas"><span data-x="-.35">Sistemas que</span><span data-x=".3">responden cuando</span><span data-x="-.2">preguntas</span></h1>
-<div class="b"><p>Soy Juan Pablo Rios, desarrollador full-stack con más de 15 años de experiencia. Creo sistemas a medida, los conecto entre sí e integro inteligencia artificial donde ahorra trabajo.</p><div class="row"><a class="btn f" href="#proyectos">Ver proyectos</a><a class="btn" href="#contacto">Contacto</a></div></div></header>
+<div class="b"><p>Soy Juan Pablo Rios, desarrollador full-stack con más de 15 años de experiencia. Creo sistemas a medida, los conecto entre sí e integro inteligencia artificial donde ahorra trabajo.</p><div class="row"><a class="btn f" href="#proyectos">Ver proyectos destacados</a><a class="btn" href="#contacto">Contacto</a></div></div></header>
 <style>
 .p{position:sticky;min-height:100svh;padding:6rem var(--pad) 4rem;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(2rem,4vw,4.5rem);align-items:center;overflow:clip}
 .p::after{content:"";position:absolute;inset:0;background:#000;opacity:var(--d,0);pointer-events:none}
@@ -45,6 +45,7 @@ h1 i{display:inline-block;font-style:normal}.js h1 i{animation:up 1s cubic-bezie
 .fr{border-radius:.8rem;overflow:clip;box-shadow:0 2rem 5rem #0005}.fr img,.fr video{width:100%}.cap{font-size:.95rem;opacity:.8;margin-top:.9rem}
 .p .btn:hover{background:#fff;color:#0c2625;border-color:#fff}
 @media(max-width:900px){.p{grid-template-columns:minmax(0,1fr);padding:5rem var(--pad) 3rem;align-content:center}}
+.intro{background:var(--deep);color:#e6f1ee;padding:clamp(5rem,11vw,9rem) var(--pad) 0}.intro h2{font-size:clamp(2.6rem,8.5vw,9rem)}.intro p{margin-top:1.2rem;font-size:clamp(1.05rem,1.5vw,1.3rem)}
 #erp{background:var(--deep);color:#e6f1ee}
 .demo{background:#143735;border-radius:.9rem;border:1px solid #28514d}
 .qs{display:grid;gap:.5rem;padding:1.2rem;border-bottom:1px solid #28514d}
@@ -53,6 +54,7 @@ h1 i{display:inline-block;font-style:normal}.js h1 i{animation:up 1s cubic-bezie
 .out>*{animation:in .5s both;animation-delay:calc(var(--k,0)*110ms)}@keyframes in{from{opacity:0;transform:translateY(.6rem)}}
 </style>
 <main><div style="position:relative;z-index:2" id="proyectos">
+<div class="intro"><h2 class="rv">Proyectos destacados</h2><p class="rv">Una selección de los sistemas en los que he trabajado.</p></div>
 <section class="p" id="erp"><div class="t rv"><h2>ERP con asistente</h2><p class="m">Ferretería con tres sucursales, Argentina</p><p>Un asistente responde sobre ventas, stock y clientes consultando los datos reales. Solo puede leer, respeta los permisos de cada persona y registra cada consulta.</p><p>También lee las listas de precios que mandan los proveedores en PDF y Excel. Una persona las revisa antes de aplicarlas.</p><p class="st">Laravel, React, API de Claude, MySQL</p></div>
 <div class="rv"><div class="demo"><div class="qs" role="group" aria-label="Preguntas de ejemplo"><button aria-pressed="true">¿Qué tengo que reponer esta semana?</button><button aria-pressed="false">¿Cómo van las ventas del mes?</button><button aria-pressed="false">¿Quién me debe dinero?</button></div><div class="out" aria-live="polite" id="out"></div></div><p class="cap">Pruébalo: es una recreación con datos inventados.</p></div></section>
 
@@ -90,7 +92,7 @@ footer{background:var(--mint);padding:clamp(5rem,10vw,9rem) var(--pad) 3rem;over
 dialog{border:0;padding:0;background:#000;border-radius:.8rem;width:min(94vw,78rem);margin:auto;color:#fff}dialog::backdrop{background:#000c}dialog video{width:100%;max-height:78svh}dialog button{margin:.8rem}
 </style>
 <div class="rest"><div class="mq" aria-hidden="true"><div id="mq"></div></div>
-<section class="w"><h2 class="rv">Más trabajo</h2><div class="more"><div class="rv"><h3>Control de lavadero</h3><p>Detecta cada coche por vídeo, lo graba con varias cámaras y lee la matrícula. En desarrollo.</p><p class="st">Python, FastAPI, YOLOv8, OpenCV</p></div><div class="rv"><h3>Marketplace de licencias</h3><p>Venta de licencias con pago con tarjeta, renovación automática, cupones y facturas.</p><p class="st">Laravel, Redsys</p></div></div></section>
+<section class="w"><h2 class="rv">Otros proyectos</h2><div class="more"><div class="rv"><h3>Control de lavadero</h3><p>Detecta cada coche por vídeo, lo graba con varias cámaras y lee la matrícula. En desarrollo.</p><p class="st">Python, FastAPI, YOLOv8, OpenCV</p></div><div class="rv"><h3>Marketplace de licencias</h3><p>Venta de licencias con pago con tarjeta, renovación automática, cupones y facturas.</p><p class="st">Laravel, Redsys</p></div></div></section>
 <section class="w" id="tecnologias"><h2 class="rv">Con qué trabajo</h2><dl class="rv"><dt>Inteligencia artificial</dt><dd>API de Claude y Gemini, uso de herramientas, respuestas estructuradas, modelos locales con Ollama, visión por ordenador</dd><dt>Backend</dt><dd>PHP, Laravel, Node.js, Python, FastAPI, API REST, webhooks, OAuth2</dd><dt>Frontend y móvil</dt><dd>React, TypeScript, Next.js, Tailwind CSS, React Native</dd><dt>Datos</dt><dd>MySQL, PostgreSQL, SQLite, MongoDB, migraciones entre sistemas</dd><dt>Servidores</dt><dd>Linux, Docker, Nginx, Cloudflare, despliegues con Git, copias de seguridad</dd></dl></section>
 <footer id="contacto"><div class="giant" data-x data-c>Hablemos</div><p>Cuéntame qué proceso te quita tiempo y te digo qué se puede automatizar. Trabajo en remoto desde San Rafael, Mendoza, Argentina.</p><div class="row"><a class="btn f" href="mailto:juampa.dev@gmail.com">juampa.dev@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/rios-juan-pablo/">LinkedIn</a></div></footer></div></main>
 <dialog id="dl" aria-label="Vídeo"><video controls playsinline></video><button class="btn" autofocus>Cerrar</button></dialog>
