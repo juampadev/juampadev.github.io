@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juan Pablo Rios, desarrollador full-stack</title>
+<meta name="claude:search" content="Portafolio de un desarrollador full-stack que integra inteligencia artificial en sistemas de gestión. Titulares grandes que se deslizan, proyectos a pantalla completa que se apilan con vídeos y capturas, y una demostración interactiva de un asistente.">
+<meta name="description" content="Desarrollo sistemas de gestión a medida e integro inteligencia artificial en ellos. Laravel, React, Node.js, API de Claude y Gemini.">
+<style>
+@font-face{font-family:SG;src:url(fonts/schibsted-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:JB;src:url(fonts/jetbrains-mono-latin-wght-normal.woff2) format("woff2");font-weight:100 800;font-display:swap}
+:root{color-scheme:light;--ink:#0c2625;--bg:#f3f7f5;--deep:#0c2625;--mint:#8fe0c8;--ac:#0f766e;--pad:clamp(1.25rem,4vw,4rem)}
+*{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth}
+body{font:400 1.0625rem/1.55 SG,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}a{color:inherit}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #e8a33d;outline-offset:3px}
+h1,.giant{font-weight:800;letter-spacing:-.045em;line-height:.95}
+h2{font-weight:750;letter-spacing:-.035em;line-height:1;font-size:clamp(2.3rem,5vw,4.6rem);text-wrap:balance}
+.btn{display:inline-flex;align-items:center;min-height:3rem;padding:.6rem 1.4rem;border-radius:3rem;border:1.5px solid currentColor;background:none;color:inherit;font:650 1rem SG,sans-serif;text-decoration:none;cursor:pointer;transition:background .25s,color .25s}
+.btn.f,.btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}.btn.f:hover{background:var(--ac);border-color:var(--ac)}
+.row{display:flex;flex-wrap:wrap;gap:.7rem}
+.js .rv{opacity:0;transform:translateY(2.2rem);transition:opacity .8s,transform .9s cubic-bezier(.2,.7,.1,1)}.js .rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add("js")</script></head><body>
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem var(--pad);color:#fff;mix-blend-mode:difference;transition:transform .35s}nav.off:not(:focus-within){transform:translateY(-110%)}
+nav a{text-decoration:none;padding:.6rem 0}nav b{font-weight:750}nav div{display:flex;gap:clamp(1rem,2.5vw,2.2rem)}nav div a:hover{text-decoration:underline;text-underline-offset:.35em}
+.hero{position:sticky;top:0;min-height:100svh;padding:6rem var(--pad) 2.5rem;display:flex;flex-direction:column;justify-content:space-between;gap:2rem;overflow:clip}
+h1{font-size:clamp(2.7rem,min(9.2vw,21svh),12rem)}h1 span{display:block;overflow:clip;overflow-clip-margin:.02em;padding-bottom:.12em;margin-bottom:-.08em;white-space:nowrap;will-change:transform}
+h1 span:nth-child(2){margin-left:7vw}h1 span:nth-child(3){margin-left:3vw}
+h1 i{display:inline-block;font-style:normal}.js h1 i{animation:up 1s cubic-bezier(.16,.8,.2,1) both;animation-delay:calc(var(--i)*32ms)}
+@keyframes up{from{transform:translateY(110%) rotate(6deg)}}
+.hero .b{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}.hero p{max-width:34rem;font-size:clamp(1.05rem,1.5vw,1.3rem)}
+@media(max-width:700px){h1{font-size:15.2vw}h1 span:nth-child(n){margin-left:0;white-space:normal}nav b{display:none}nav{justify-content:center}}
+</style>
+<nav aria-label="Principal"><b>Juan Pablo Rios</b><div><a href="#proyectos">Proyectos</a><a href="#tecnologias">Tecnologías</a><a href="#contacto">Contacto</a></div></nav>
+<header class="hero"><h1 aria-label="Sistemas que responden cuando preguntas"><span data-x="-.35">Sistemas que</span><span data-x=".3">responden cuando</span><span data-x="-.2">preguntas</span></h1>
+<div class="b"><p>Soy Juan Pablo Rios, desarrollador full-stack con más de 15 años de experiencia. Creo sistemas a medida, los conecto entre sí e integro inteligencia artificial donde ahorra trabajo.</p><div class="row"><a class="btn f" href="#proyectos">Ver proyectos</a><a class="btn" href="#contacto">Contacto</a></div></div></header>
+<style>
+.p{position:sticky;min-height:100svh;padding:6rem var(--pad) 4rem;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(2rem,4vw,4.5rem);align-items:center;overflow:clip}
+.p::after{content:"";position:absolute;inset:0;background:#000;opacity:var(--d,0);pointer-events:none}
+.p .t p{margin-top:1.2rem;max-width:32rem}.p .m{font-weight:650;margin-top:.8rem!important}.p .row{margin-top:1.8rem}
+.st{font:500 .9rem/1.6 JB,monospace;opacity:.8}
+.fr{border-radius:.8rem;overflow:clip;box-shadow:0 2rem 5rem #0005}.fr img,.fr video{width:100%}.cap{font-size:.95rem;opacity:.8;margin-top:.9rem}
+.p .btn:hover{background:#fff;color:#0c2625;border-color:#fff}
+@media(max-width:900px){.p{grid-template-columns:minmax(0,1fr);padding:5rem var(--pad) 3rem;align-content:center}}
+#erp{background:var(--deep);color:#e6f1ee}
+.demo{background:#143735;border-radius:.9rem;border:1px solid #28514d}
+.qs{display:grid;gap:.5rem;padding:1.2rem;border-bottom:1px solid #28514d}
+.qs button{font:500 1.05rem SG,sans-serif;text-align:left;color:#e9f4f1;background:#1c4643;border:1px solid transparent;border-radius:.5rem;padding:.75rem 1rem;min-height:2.9rem;cursor:pointer;transition:background .2s}.qs button:hover{border-color:#5b827c}.qs button[aria-pressed=true]{background:var(--mint);color:var(--deep);font-weight:650}
+.out{padding:1.2rem;min-height:15.5rem}.tool{font:500 .9rem/1.6 JB,monospace;color:var(--mint);overflow-wrap:anywhere}.tool i{font-style:normal;color:#a9c6bf}.ans{color:#fff;font-weight:600;font-size:1.15rem;margin:.8rem 0 .6rem}.out ul{padding-left:1.1rem}.out li{margin:.3rem 0}
+.out>*{animation:in .5s both;animation-delay:calc(var(--k,0)*110ms)}@keyframes in{from{opacity:0;transform:translateY(.6rem)}}
+</style>
+<main><div style="position:relative;z-index:2" id="proyectos">
+<section class="p" id="erp"><div class="t rv"><h2>ERP con asistente</h2><p class="m">Ferretería con tres sucursales, Argentina</p><p>Un asistente responde sobre ventas, stock y clientes consultando los datos reales. Solo puede leer, respeta los permisos de cada persona y registra cada consulta.</p><p>También lee las listas de precios que mandan los proveedores en PDF y Excel. Una persona las revisa antes de aplicarlas.</p><p class="st">Laravel, React, API de Claude, MySQL</p></div>
+<div class="rv"><div class="demo"><div class="qs" role="group" aria-label="Preguntas de ejemplo"><button aria-pressed="true">¿Qué tengo que reponer esta semana?</button><button aria-pressed="false">¿Cómo van las ventas del mes?</button><button aria-pressed="false">¿Quién me debe dinero?</button></div><div class="out" aria-live="polite" id="out"></div></div><p class="cap">Pruébalo: es una recreación con datos inventados.</p></div></section>
+
+<section class="p" style="background:#0a1c33;color:#e8f0fa"><div class="t rv"><h2>eHotel Grinpass</h2><p class="m">Alojamientos en España, en producción</p><p>Reservas, apartamentos y accesos en un solo panel. El huésped entra con su móvil o con un código, sin llaves.</p><p>La web tiene un chat de ventas con IA y voz, que puede pasar la conversación a WhatsApp.</p><p class="st">Laravel, React, Gemini, TTLock, eWeLink, Aqara</p></div>
+<div class="rv"><div class="fr"><video data-auto muted loop playsinline controls preload="none" poster="media/ehotel.jpg" src="media/ehotel.mp4" aria-label="Vídeo de presentación de eHotel Grinpass"></video></div><p class="cap">Vídeo de presentación. Activa el sonido para oír la locución.</p></div></section>
+
+<section class="p" style="background:#ff9466;color:#2a1008"><div class="t rv"><h2>Fusión 3D</h2><p class="m">Gemelo digital de edificios</p><p>Del croquis de una planta sale un modelo 3D conectado a los sensores: cada estancia cambia de color según su temperatura.</p><p>Sobre un diseño ya existente, puse la plataforma en marcha e integré los equipos de TTLock, eWeLink, Aqara y LaylaElectric.</p><p class="st">Node.js, TypeScript, React, PostgreSQL, InfluxDB, MQTT, Grafana, Docker</p></div>
+<div class="rv"><div class="fr"><video data-auto muted loop playsinline controls preload="none" width="1360" height="694" poster="media/fusion3d.jpg" src="media/fusion3d.mp4" aria-label="Vídeo del editor: el plano de una oficina y su modelo 3D girando con las estancias coloreadas por temperatura"></video></div><p class="cap">Grabación con el edificio de demostración.</p></div></section>
+
+<style>.duo{position:relative;padding:0 9% 6% 0}.duo .ph{position:absolute;right:0;bottom:0;width:21%;border-radius:1rem;overflow:clip;border:4px solid #0f1713;box-shadow:0 1.5rem 3rem #0007}</style>
+<section class="p" style="background:#cfe89a;color:#17210a"><div class="t rv"><h2>GrinPark</h2><p class="m">Acceso a garajes comunitarios</p><p>Un panel para la comunidad y una app para los vecinos. La barrera se abre por Bluetooth, por internet o con una llamada, y el sistema sabe qué plazas están ocupadas.</p><p class="st">Laravel, React, React Native, Asterisk</p><div class="row"><button class="btn" data-v="media/grinpark-app.mp4">Ver la app en vídeo</button><button class="btn" data-v="media/grinpark-panel.mp4">Ver el panel en vídeo</button></div></div>
+<div class="rv"><div class="duo"><div class="fr"><img src="media/grinpark-panel.webp" width="1440" height="900" alt="Panel de GrinPark con plazas libres, vehículos dentro y accesos por hora"></div><img class="ph" src="media/grinpark-app.webp" width="600" height="1298" alt="App de GrinPark con los botones para entrar y salir"></div><p class="cap">Capturas con datos de ejemplo.</p></div></section>
+
+<section class="p" style="background:#21464b;color:#f1f7ea"><div class="t rv"><h2>GrinCare</h2><p class="m">Teleasistencia para personas mayores</p><p>Compara el día de cada persona con su rutina habitual y avisa a la cuidadora cuando algo no encaja. La IA redacta los resúmenes, pero nunca lanza una alerta crítica por su cuenta.</p><p>Puede funcionar en un servidor propio, para que los datos de salud no salgan de él.</p><p class="st">Node.js, SQLite, Gemini, Ollama</p></div>
+<div class="rv"><div class="fr"><img loading="lazy" src="media/grincare.webp" width="1284" height="574" alt="Simulador de GrinCare que compara la rutina habitual con la de hoy y muestra una alerta"></div><p class="cap">Simulador de la web, con un caso ficticio.</p></div></section>
+
+<section class="p" style="background:#ffd75e;color:#2b2005"><div class="t rv"><h2>TaxsTools</h2><p class="m">Oficinas de impuestos en Estados Unidos, en producción</p><p>Firma electrónica, editor de PDF y conversor del formulario 8949 con un solo acceso. Los clientes firman desde el móvil con un enlace.</p><p>Sobre una primera versión ya existente, hice la web, el cobro por planes y el panel de administración, y mejoré la firma y el editor.</p><p class="st">Next.js, React, TypeScript, Prisma, Stripe, Python, FastAPI</p><div class="row"><a class="btn" href="https://taxstools.com" target="_blank" rel="noopener">Visitar taxstools.com</a></div></div>
+<div class="rv"><div class="fr"><video data-auto muted loop playsinline controls preload="none" width="1360" height="694" poster="media/taxstools.jpg" src="media/taxstools.mp4" aria-label="Vídeo del editor de PDF: se cambian un importe y un nombre, se dibuja una firma y se coloca en el documento"></video></div><p class="cap">Grabación del editor de PDF con un documento inventado.</p></div></section>
+
+<section class="p" style="background:#4a3fc4;color:#fff"><div class="t rv"><h2>ServicesFlow</h2><p class="m">Punto de venta para negocios de servicios</p><p>Ventas, cobros pendientes, gastos y caja para oficinas de impuestos y trámites con varias tiendas, con suscripción por planes.</p><p class="st">Next.js, Prisma, Stripe</p></div>
+<div class="rv"><div class="fr"><img loading="lazy" src="media/servicesflow-pos.webp" width="1348" height="795" alt="Punto de venta de ServicesFlow con servicios y la orden actual"></div></div></section>
+
+<style>.tel{max-width:19rem;margin:auto;border-radius:2rem;border:7px solid #10204a;background:#fff}.tel video{width:100%;max-height:74svh;object-fit:cover;object-position:top}</style>
+<section class="p" style="background:#a9c8ff;color:#0d1c44"><div class="t rv"><h2>FicharBot</h2><p class="m">Control horario de personal</p><p>Los empleados fichan desde un chat: entrada, pausa y salida, con foto de un código QR para confirmar que están en su puesto. La empresa lo ve todo en su panel.</p><p class="st">PHP, MySQL, Node.js, Messenger</p></div>
+<div class="rv"><div class="fr tel"><video data-auto muted loop playsinline controls preload="none" poster="media/ficharbot.jpg" src="media/ficharbot.mp4" aria-label="Vídeo de un empleado de prueba que ficha con un código QR"></video></div></div></section></div>
+
+<style>
+.rest{position:relative;z-index:3;background:var(--bg)}
+.mq{overflow:clip;padding:clamp(2.5rem,6vw,5rem) 0;white-space:nowrap}.mq div{display:inline-block;font-size:clamp(2.6rem,7vw,6.5rem);animation:mq 45s linear infinite}.mq:hover div{animation-play-state:paused}.mq span{margin-right:.55em;font-weight:500}.mq span:nth-child(even){color:var(--ac)}@keyframes mq{to{transform:translateX(-50%)}}
+.w{padding:clamp(2rem,5vw,4rem) var(--pad) clamp(4rem,8vw,7rem)}
+.w h2{margin-bottom:2.5rem}.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:2rem 4rem}.more h3{font-size:1.6rem;letter-spacing:-.02em;margin-bottom:.4rem}.more .st{margin-top:.5rem;color:var(--ac);opacity:1}
+dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr)}dt,dd{padding:1.1rem 0;border-top:1px solid #bfd1cb}dt{font-weight:750;padding-right:1rem}
+@media(max-width:700px){dl{display:block}dd{border:0;padding-top:0}dt{padding-bottom:.2rem}}
+footer{background:var(--mint);padding:clamp(5rem,10vw,9rem) var(--pad) 3rem;overflow:clip}footer .giant{font-size:clamp(3.4rem,15vw,17rem);white-space:nowrap;margin-bottom:2.5rem}footer p{font-size:1.25rem;max-width:36rem;margin-bottom:1.8rem}
+dialog{border:0;padding:0;background:#000;border-radius:.8rem;width:min(94vw,78rem);margin:auto;color:#fff}dialog::backdrop{background:#000c}dialog video{width:100%;max-height:78svh}dialog button{margin:.8rem}
+</style>
+<div class="rest"><div class="mq" aria-hidden="true"><div id="mq"></div></div>
+<section class="w"><h2 class="rv">Más trabajo</h2><div class="more"><div class="rv"><h3>Control de lavadero</h3><p>Detecta cada coche por vídeo, lo graba con varias cámaras y lee la matrícula. En desarrollo.</p><p class="st">Python, FastAPI, YOLOv8, OpenCV</p></div><div class="rv"><h3>Marketplace de licencias</h3><p>Venta de licencias con pago con tarjeta, renovación automática, cupones y facturas.</p><p class="st">Laravel, Redsys</p></div></div></section>
+<section class="w" id="tecnologias"><h2 class="rv">Con qué trabajo</h2><dl class="rv"><dt>Inteligencia artificial</dt><dd>API de Claude y Gemini, uso de herramientas, respuestas estructuradas, modelos locales con Ollama, visión por ordenador</dd><dt>Backend</dt><dd>PHP, Laravel, Node.js, Python, FastAPI, API REST, webhooks, OAuth2</dd><dt>Frontend y móvil</dt><dd>React, TypeScript, Next.js, Tailwind CSS, React Native</dd><dt>Datos</dt><dd>MySQL, PostgreSQL, SQLite, MongoDB, migraciones entre sistemas</dd><dt>Servidores</dt><dd>Linux, Docker, Nginx, Cloudflare, despliegues con Git, copias de seguridad</dd></dl></section>
+<footer id="contacto"><div class="giant" data-x data-c>Hablemos</div><p>Cuéntame qué proceso te quita tiempo y te digo qué se puede automatizar. Trabajo en remoto desde San Rafael, Mendoza, Argentina.</p><div class="row"><a class="btn f" href="mailto:juampa.dev@gmail.com">juampa.dev@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/rios-juan-pablo/">LinkedIn</a></div></footer></div></main>
+<dialog id="dl" aria-label="Vídeo"><video controls playsinline></video><button class="btn" autofocus>Cerrar</button></dialog>
+<script>{
+const $=(s,r=document)=>[...r.querySelectorAll(s)],still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+// Portada: cada letra entra por separado
+let n=0;$("h1 span").forEach(s=>s.innerHTML=s.textContent.split(" ").map(w=>`<b style="white-space:nowrap;font-weight:inherit">${[...w].map(c=>`<i style="--i:${n++}">${c}</i>`).join("")}</b>`).join(" "));
+// Franja en movimiento
+const T=["Laravel","React","Claude","Node.js","Gemini","Python","Next.js","WhatsApp","Docker","TypeScript"];document.getElementById("mq").innerHTML=[...T,...T].map(t=>`<span>${t}</span>`).join("");
+// Demostración del asistente
+const D=[{t:[["recomendaciones_reposicion","dias_cobertura: 7"]],a:"Hay tres productos urgentes. Dos los puedes mover entre sucursales y solo uno hay que pedirlo.",l:["Tornillo 6 × 40: pasa 200 de Centro a Norte","Cinta aisladora: pasa 15 de Sur a Centro","Pintura látex 20 L: pide 12 al proveedor"]},
+{t:[["resumen_ventas","este mes"],["rubros_marcas_proveedores","este mes"]],a:"Vas un 8 % por encima del mes pasado, sobre todo por Pinturas.",l:["Centro concentra la mitad de las ventas","Pinturas sube un 21 %","Herramientas eléctricas baja un 6 %"]},
+{t:[["clientes_y_cuentas_corrientes","este mes"]],a:"Cuatro clientes tienen saldo pendiente. Conviene empezar por el más antiguo.",l:["Construcciones del Este: 74 días sin pagar","Taller Norte: 41 días","Otros dos, con menos de 30 días"]}];
+const b=$(".qs button"),show=i=>{b.forEach((x,k)=>x.setAttribute("aria-pressed",k===i));let k=0;out.innerHTML=D[i].t.map(([a,p])=>`<p class="tool" style="--k:${k++}">${a} <i>${p}</i></p>`).join("")+`<p class="ans" style="--k:${k++}">${D[i].a}</p><ul style="--k:${k}">${D[i].l.map(x=>`<li>${x}</li>`).join("")}</ul>`};
+const out=document.getElementById("out");b.forEach((x,i)=>x.onclick=()=>show(i));show(0);
+// Aparición al bajar y vídeos que solo se reproducen a la vista
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.12});$(".rv").forEach(e=>io.observe(e));
+const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!still)v.play().catch(()=>{});else v.pause()}),{threshold:.4});$("video[data-auto]").forEach(v=>vo.observe(v));
+// Apilado: cada proyecto se queda fijo y se oscurece cuando llega el siguiente
+const P=$(".p"),X=$("[data-x]"),size=()=>P.forEach(p=>p.style.top=Math.min(0,innerHeight-p.offsetHeight)+"px");
+const move=()=>{const h=innerHeight;P.forEach((p,i)=>{const q=P[i+1]||document.querySelector(".rest"),r=q.getBoundingClientRect().top;p.style.setProperty("--d",Math.max(0,Math.min(.6,(1-r/h)*.6)).toFixed(3))});
+if(!still)X.forEach(e=>{const x="c"in e.dataset?Math.max(0,e.getBoundingClientRect().top-h*.35)*.6:Math.min(h,scrollY)*e.dataset.x;e.style.transform=`translateX(${x.toFixed(1)}px)`})};
+let last=scrollY;const nav=document.querySelector("nav");addEventListener("scroll",()=>{const y=scrollY;if(Math.abs(y-last)>6){nav.classList.toggle("off",y>last&&y>innerHeight*.3);last=y}},{passive:true});
+let q=0;const tick=()=>{if(!q){q=1;requestAnimationFrame(()=>{q=0;move()})}};addEventListener("scroll",tick,{passive:true});const ro=new ResizeObserver(()=>{size();tick()});P.forEach(p=>ro.observe(p));addEventListener("resize",()=>{size();tick()});size();move();
+// Vídeos en ventana
+const dl=document.getElementById("dl"),dv=dl.querySelector("video");$("[data-v]").forEach(x=>x.onclick=()=>{dv.src=x.dataset.v;dl.showModal();dv.play().catch(()=>{})});dl.querySelector("button").onclick=()=>dl.close();dl.onclick=e=>{if(e.target===dl)dl.close()};dl.onclose=()=>dv.pause();
+}</script></body></html>
